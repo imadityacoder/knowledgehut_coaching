@@ -68,17 +68,16 @@ export function MeetRahiSir() {
         </Reveal>
 
         <div className="mt-8 grid items-center gap-6 lg:grid-cols-[5fr_6fr] lg:gap-10">
-          {/* Photo side */}
           <Reveal>
             <div className="relative mx-auto max-w-xs lg:max-w-none">
               <motion.div
                 whileHover={{ scale: 1.01 }}
                 transition={{ type: "spring", stiffness: 280, damping: 22 }}
-                className="relative aspect-[4/5] overflow-hidden rounded-2xl shadow-2xl ring-4 ring-white/20"
+                className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-2xl ring-4 ring-white/20"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?auto=format&fit=crop&w=700&q=80"
-                  alt="Teacher guiding students at The Knowledge Hut in Patna"
+                  src="/images/certificate_distribution_1.jpg"
+                  alt="Santosh Sir with students during certificate distribution at The Knowledge Hut, Patna"
                   className="h-full w-full object-cover"
                   loading="lazy"
                 />

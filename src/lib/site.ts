@@ -376,6 +376,24 @@ export const SUCCESS_STORIES = [
 
 export const GALLERY_IMAGES = [
   {
+    src: "/images/classroom_session_1.jpg",
+    alt: "Live classroom session in progress at The Knowledge Hut coaching center, Patna",
+    category: "Classroom Sessions",
+    span: "tall",
+  },
+  {
+    src: "/images/certificate_distribution_1.jpg",
+    alt: "Certificate distribution ceremony with teacher Santosh Sir and students holding their achievement awards",
+    category: "Student Activities",
+    span: "wide",
+  },
+  {
+    src: "/images/certificate_distribution_2.jpg",
+    alt: "Coaching students proudly displaying their certificates at The Knowledge Hut",
+    category: "Academic Coaching",
+    span: "normal",
+  },
+  {
     src: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80",
     alt: "Structured classroom coaching at The Knowledge Hut",
     category: "Classroom Sessions",

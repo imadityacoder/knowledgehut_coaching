@@ -4,6 +4,7 @@ import { TrustIndicators } from "@/components/sections/TrustIndicators";
 import { PainPoints } from "@/components/sections/PainPoints";
 import { WhyRahiSir } from "@/components/sections/WhyRahiSir";
 import { Courses } from "@/components/sections/Courses";
+import { Announcements } from "@/components/sections/Announcements";
 import { Transformation } from "@/components/sections/Transformation";
 import { MeetRahiSir } from "@/components/sections/MeetRahiSir";
 import { SuccessStories } from "@/components/sections/SuccessStories";
@@ -24,6 +25,7 @@ export default function Home() {
         <PainPoints />
         <WhyRahiSir />
         <Courses />
+        <Announcements />
         <Transformation />
         <MeetRahiSir />
         <SuccessStories />

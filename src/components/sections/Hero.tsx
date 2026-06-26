@@ -116,25 +116,51 @@ export function Hero() {
             </motion.ul>
           </div>
 
-          {/* Right side — image collage */}
+          {/* Right side — real photo collage */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.7, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
             className="relative mx-auto w-full max-w-sm lg:max-w-none"
           >
-            <div className="relative aspect-[5/6] overflow-hidden rounded-2xl shadow-brand ring-1 ring-border/40 sm:aspect-[4/5]">
-              <img
-                src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80"
-                alt="The Knowledge Hut students in a focused classroom in Patna"
-                className="h-full w-full object-cover"
-                loading="eager"
-                fetchPriority="high"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-foreground/40 via-transparent to-transparent" />
+            {/* 3-photo mosaic grid */}
+            <div className="grid grid-cols-2 gap-2 sm:gap-3">
+              {/* Tall main photo — classroom session */}
+              <div className="row-span-2 overflow-hidden rounded-2xl shadow-brand ring-1 ring-border/40">
+                <img
+                  src="/images/classroom_session_1.jpg"
+                  alt="Live classroom session at The Knowledge Hut, Patna"
+                  className="h-full w-full object-cover"
+                  style={{ minHeight: "260px" }}
+                  loading="eager"
+                  fetchPriority="high"
+                />
+              </div>
+
+              {/* Top-right — certificate distribution with teacher */}
+              <div className="overflow-hidden rounded-2xl shadow-soft ring-1 ring-border/40">
+                <img
+                  src="/images/certificate_distribution_1.jpg"
+                  alt="Santosh Sir with students holding certificates at The Knowledge Hut"
+                  className="h-full w-full object-cover"
+                  style={{ minHeight: "120px" }}
+                  loading="eager"
+                />
+              </div>
+
+              {/* Bottom-right — group certificate photo */}
+              <div className="overflow-hidden rounded-2xl shadow-soft ring-1 ring-border/40">
+                <img
+                  src="/images/certificate_distribution_2.jpg"
+                  alt="Students proudly displaying their achievement certificates at The Knowledge Hut"
+                  className="h-full w-full object-cover"
+                  style={{ minHeight: "120px" }}
+                  loading="lazy"
+                />
+              </div>
             </div>
 
-            {/* Floating rating card — smaller, tighter */}
+            {/* Floating rating card */}
             <motion.div
               initial={{ opacity: 0, x: -12, y: 12 }}
               animate={{ opacity: 1, x: 0, y: 0 }}
@@ -190,7 +216,7 @@ export function Hero() {
             >
               <div className="flex items-center gap-1.5 text-xs font-semibold text-confidence">
                 <Sparkles className="h-3.5 w-3.5" />
-                Academics, Coding & English
+                Academics, Coding &amp; English
               </div>
             </motion.div>
           </motion.div>
